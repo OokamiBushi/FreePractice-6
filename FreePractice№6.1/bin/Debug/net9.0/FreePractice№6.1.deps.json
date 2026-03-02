@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FreePractice№6.1/1.0.0": {
+        "runtime": {
+          "FreePractice№6.1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FreePractice№6.1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

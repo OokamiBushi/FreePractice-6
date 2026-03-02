@@ -1,0 +1,14 @@
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/bin/Debug/net9.0/FreePractice№6.7
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/bin/Debug/net9.0/FreePractice№6.7.deps.json
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/bin/Debug/net9.0/FreePractice№6.7.runtimeconfig.json
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/bin/Debug/net9.0/FreePractice№6.7.dll
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/bin/Debug/net9.0/FreePractice№6.7.pdb
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.AssemblyInfoInputs.cache
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.AssemblyInfo.cs
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.csproj.CoreCompileInputs.cache
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.dll
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/refint/FreePractice№6.7.dll
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.pdb
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/FreePractice№6.7.genruntimeconfig.cache
+/Users/ookamibushi/Программирование/C#/Для свободной практики/FreePractice№6/FreePractice№6.7/obj/Debug/net9.0/ref/FreePractice№6.7.dll
